@@ -1,27 +1,29 @@
-# Datele proiectului
+# Date generate – Numere Prime
 
-Completați această fișă înainte de a pune fișierul CSV în acest folder. Fișierele rămân sub 5 MB; dacă setul original este mai mare, se decupează (coloanele și anii de interes) și se explică aici cum.
+Datele sunt generate de notebook-ul echipei prin apelul `prime(N, N_MIN)`.
 
-| Câmp | Valoare |
-| --- | --- |
-| Fișier | `<nume.csv>` |
-| Sursa (instituție, pagină) | `<de exemplu Eurostat, tabelul demo_pjan, https://...>` |
-| Data descărcării | `<zz.ll.aaaa>` |
-| Licența datelor | `<de exemplu CC BY 4.0, licență deschisă Eurostat>` |
-| Cum a fost obținut fișierul | `<export din interfața web / API / decupare din fișierul original cu ...>` |
-| Prelucrări făcute înainte de commit | `<niciuna / eliminarea coloanelor ... / filtrarea anilor ...>` |
+## Parametri
+
+- `TEMA = "prime"` – selectează generatorul pentru numere prime.
+- `N_MIN = 100` – prima valoare din intervalul analizat.
+- `N = 300` – limita superioară până la care sunt căutate numerele prime.
+
+## Metoda de generare
+
+Notebook-ul folosește ciurul lui Eratostene pentru a determina numerele
+prime până la 300. Pentru fiecare valoare `x` selectată între 100 și 300,
+calculează câte numere prime sunt mai mici sau egale cu `x` și compară
+acest număr cu `x / ln(x)` și cu `Li(x)`.
+
+Valorile lui `x` sunt alese pornind de la 200 de puncte distribuite
+geometric. Se adaugă puterile lui 10 din interval și se elimină valorile
+duplicate. Tabelul rezultat are 173 de rânduri.
 
 ## Coloane
 
-| Coloană | Tip | Semnificație | Unitate |
-| --- | --- | --- | --- |
-| `<an>` | întreg | anul de referință | |
-| `<valoare>` | real | `<ce măsoară>` | `<unitate>` |
-
-## Citare în raport
-
-Intrarea BibTeX corespunzătoare din `report/refs.bib`: `<cheia intrării>`.
-
-## Date personale
-
-Fișierele din acest folder nu conțin date personale (nume, adrese, identificatori) ale unor persoane fizice.
+| Coloană | Semnificație |
+|---|---|
+| `x` | Valoarea la care se face comparația |
+| `pi` | Numărul de numere prime mai mici sau egale cu `x` |
+| `x_ln_x` | Valoarea expresiei `x / ln(x)` |
+| `Li` | Valoarea integralei logaritmice, aproximată prin regula trapezelor |
