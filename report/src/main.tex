@@ -1,0 +1,125 @@
+% Raportul de proiect DCTC: scheletul echipei (Overleaf, compilator pdfLaTeX).
+% Ce completați: textele din parantezele drepte roșii, \decompletat{...}; la final nu mai rămâne niciunul.
+% Nu redenumiți main.tex, refs.bib și folderul figures/; numele fișierelor: litere mici, fără spații și diacritice.
+
+\documentclass[11pt,a4paper]{article}
+
+% Pachetele (explicate în cursul 4, capitolul 5)
+\usepackage[T1]{fontenc}         % diacriticele ă, â, î, ș, ț și despărțirea în silabe
+\usepackage[romanian]{babel}     % „Figura”, „Tabela”, „Bibliografie”, regulile limbii române
+\usepackage{lmodern}             % fontul Latin Modern, clar și pe ecran
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath}             % formule: equation, align
+\usepackage{graphicx}            % figuri: \includegraphics
+\usepackage{booktabs}            % tabele: \toprule, \midrule, \bottomrule
+\usepackage{xcolor}
+\usepackage[numbers]{natbib}   % citări numerotate [1]; adresele web și DOI-urile în bibliografie
+\usepackage[hidelinks]{hyperref} % link-uri; se încarcă ultimul
+
+% Marcajul câmpurilor de completat (îl ștergeți pe măsură ce completați)
+\newcommand{\decompletat}[1]{\textcolor{red}{[#1]}}
+
+\title{\decompletat{Studiul numerelor prime: identificare,
+proprietati si distributie}}
+\author{\decompletat{Hales Roberto Adrian} \and \decompletat{Godja Lavinia} \and \decompletat{Chiuzbaian David}\\[4pt] \and \decompletat{Cimpean Roxana Nicoleta}\\[4pt]
+  \small Echipa \decompletat{Leii}, \emph{Dezvoltare colaborativă și tehnologii cloud}}
+\date{\today}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\decompletat{Trei--cinci propoziții: întrebarea studiului, datele folosite, metoda, rezultatul principal.
+Rezumatul se scrie la final.}
+\end{abstract}
+
+\section{Introducere}
+\label{sec:introducere}
+
+Numerele prime reprezintă elementele fundamentale ale aritmeticii, având un rol esențial atât în teoria pură a numerelor, cât și în aplicații moderne precum criptografia și securitatea sistemelor informatice. Înțelegerea modului în care aceste numere sunt distribuite pe axa numerelor naturale a constituit una dintre cele mai importante provocări ale matematicii, culminând cu demonstrarea teoremei numerelor prime, care descrie comportamentul asimptotic al densității lor~\cite{newman_editorial_1980}. Pe măsură ce intervalele analizate cresc, identificarea eficientă și analiza frecvenței numerelor prime devin probleme relevante din punct de vedere computațional.
+
+În acest context, întrebarea studiului nostru este: \emph{Întrebarea studiului: Cum putem identifica numerele prime și analiza distribuția lor într-un interval de numere naturale?
+
+}
+
+Pentru a răspunde acestei întrebări, datele analizate în raport nu provin dintr-o sursă externă preexistentă, ci sunt generate algoritmic printr-un script dedicat. Mai exact, se determină mulțimea numerelor prime situate în diverse intervale naturale $[1, N]$ și se calculează indicatori precum numărul total de valori prime $\pi(N)$ și frecvența lor relativă $f_N$. Generarea eficientă a acestor numere se bazează pe metode de tip ciur algoritmic, optimizate pentru a reduce complexitatea de calcul față de verificarea individuală prin divizibilitate~\cite{pritchard_sublinear_1981}.
+
+În continuare, raportul este structurat astfel: în secțiunea a doua prezentăm detaliile privind generarea datelor și metoda de calcul a indicatorilor utilizați; în secțiunea a treia ilustrăm și interpretăm rezultatele obținute prin tabele și reprezentări grafice; iar în ultima secțiune sintetizăm concluziile principale ale analizei și direcțiile viitoare de extindere.
+
+\section{Date și metodă}
+\label{sec:date}
+
+Datele provin din algoritmul ciurului aditiv subliniar pentru determinarea numerelor prime~\cite{pritchard_sublinear_1981}.
+\decompletat{Ce conține setul de date (perioada, unitatea, coloanele folosite), cum a fost descărcat
+și cum a fost curățat.}
+
+Indicatorul principal este \decompletat{numele indicatorului}, calculat cu relația
+\begin{equation}
+f_N = \frac{\pi(N)}{N} \cdot 100
+\label{eq:frecventa_prime}
+\end{equation}
+unde $\pi(N)$ reprezinta numarul de numere prime
+mai mici sau egale cu $N$, iar $f_N$ reprezinta
+procentul numerelor prime din intervalul
+de la 1 la $N$.
+
+Frecventa relativa a numerelor prime se calculeaza
+folosind relatia~\eqref{eq:frecventa_prime}.
+
+\section{Rezultate}
+\label{sec:rezultate}
+
+Tabela~\ref{tab:rezumat} rezumă \decompletat{ce rezumă}, iar Figura~\ref{fig:principala} arată
+\decompletat{ce arată}.
+
+\begin{table}[ht]
+\centering
+\caption{Frecventa numerelor prime}
+\label{tab:numere_prime}
+\begin{tabular}{|c|c|c|}
+\hline
+Interval & Numere prime & Procent \\
+\hline
+1--10 & 4 & 40\% \\
+1--20 & 8 & 40\% \\
+1--100 & 25 & 25\% \\
+\hline
+\end{tabular}
+\end{table}
+
+Rezultatele sunt prezentate in
+Tabela~\ref{tab:numere_prime}.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.85\textwidth]{figures/figura-exemplu.png}
+  \caption{\decompletat{Figura provizorie pentru studiul distributiei numerelor prime}.}
+  \label{fig:principala}
+\end{figure}
+
+\decompletat{Interpretarea rezultatelor: ce se vede în tabelă și în figură, cu valori concrete.}
+
+\section{Concluzii}
+\label{sec:concluzii}
+
+\decompletat{Răspunsul la întrebarea studiului, limitele analizei, ce s-ar putea face mai departe.}
+
+% Bibliografia: intrările din refs.bib (exportate din Zotero, cursul 5), citate în text cu \cite{...}.
+% Stilul unsrtnat le numerotează în ordinea primei citări și afișează URL-urile și DOI-urile.
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+
+\section*{Declarație privind utilizarea instrumentelor AI}
+
+În cadrul acestui laborator am utilizat Google Gemini pentru clarificarea pașilor de lucru din fișa de laborator, identificarea surselor bibliografice și structurarea formatului BibTeX în Overleaf. Toate intrările bibliografice și compilarea raportului au fost verificate manual de membrii echipei.
+
+\section*{Contribuția fiecărui membru}
+
+\begin{itemize}
+  \item \decompletat{Prenume Nume}: \decompletat{ce a scris sau a făcut}.
+  \item \decompletat{Prenume Nume}: \decompletat{ce a scris sau a făcut}.
+  \item \decompletat{Prenume Nume}: \decompletat{ce a scris sau a făcut}.
+\end{itemize}
+
+\end{document}
