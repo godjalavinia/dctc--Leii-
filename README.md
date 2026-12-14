@@ -1,6 +1,6 @@
 # Proiect DCTC: Leii
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/<utilizator>/<depozit>/blob/main/notebooks/analiza.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/godjalavinia/dctc--Leii-/blob/main/notebooks/analiza.ipynb)
 [![Verificări depozit](../../actions/workflows/repo-check.yml/badge.svg)](../../actions/workflows/repo-check.yml)
 [![Notebook reproductibil](../../actions/workflows/notebook-check.yml/badge.svg)](../../actions/workflows/notebook-check.yml)
 
