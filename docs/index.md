@@ -43,4 +43,4 @@ De completat de autor.
 
 ### Cîmpean Roxana Nicoleta
 
-De completat de autor.
+Am organizat prima întâlnire a echipei și am creat subfolderele depozitului. Pentru proiectul Numere Prime, am pregătit notebook-ul comun și am adăugat graficele și datele generate. Am completat și pagina proiectului pentru T6.
