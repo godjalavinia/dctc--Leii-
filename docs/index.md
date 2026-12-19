@@ -1,32 +1,46 @@
 ---
 layout: default
-title: "<titlul temei>"
+title: Numere prime
 ---
 
-# `<titlul temei>`
+# Numere prime
 
-**Echipa `<numele echipei>`**: `<Nume Prenume>`, `<Nume Prenume>`, `<Nume Prenume>`, `<Nume Prenume>` · Matematică informatică și Informatică, anul I · UTCN CUNBM
+**Echipa Leii** — Hales Roberto Adrian, Godja Lavinia, Chiuzbăian David și Cîmpean Roxana Nicoleta · Matematică informatică și Informatică, anul I · UTCN CUNBM
 
 ## Întrebarea studiului
 
-`<O propoziție. Ce ați vrut să aflați și de ce contează?>`
+Cum putem identifica numerele prime și analiza distribuția lor într-un interval de numere naturale?
 
 ## Datele
 
-`<Două propoziții: sursa, perioada, ce măsoară. Link către sursă.>`
+Am generat datele în notebook-ul echipei folosind ciurul lui Eratostene. Pentru valori ale lui x între 100 și 300, am calculat câte numere prime sunt mai mici sau egale cu x și am comparat rezultatele cu estimările x/ln(x) și Li(x). [Datele generate (CSV)](https://github.com/godjalavinia/dctc--Leii-/blob/main/data/date-generate.csv)
 
 ## Rezultatul principal
 
-![Figura principală](figura-1.png)
+![Comparația numărului de prime cu cele două estimări la x = 100, 200 și 300](figura-1.png)
 
-`<Trei propoziții: ce arată figura, ce ați concluzionat, ce nu puteți concluziona din aceste date. Figura se copiază din report/figures/ în docs/, pentru că site-ul vede doar folderul docs/.>`
+Graficul arată că există 25 de numere prime până la 100, 46 până la 200 și 62 până la 300. Dintre cele două estimări, Li(x) este mai apropiată de valoarea exactă la x = 200 și x = 300, iar x/ln(x) este mai apropiată la x = 100. Comparația se limitează la cele trei valori din grafic.
 
 ## Materiale
 
-- [Raportul (PDF)](https://github.com/<utilizator>/<depozit>/blob/main/report/raport.pdf)
-- [Notebook-ul reproductibil](https://colab.research.google.com/github/<utilizator>/<depozit>/blob/main/notebooks/analiza.ipynb)
-- [Depozitul GitHub](https://github.com/<utilizator>/<depozit>)
+- [Raportul (PDF)](https://github.com/godjalavinia/dctc--Leii-/blob/main/report/raport.pdf)
+- [Notebook-ul reproductibil în Colab](https://colab.research.google.com/github/godjalavinia/dctc--Leii-/blob/main/notebooks/analiza.ipynb)
+- [Depozitul GitHub](https://github.com/godjalavinia/dctc--Leii-)
 
 ## Contribuții
 
-`<Un paragraf de la fiecare membru, adăugat prin pull request propriu.>`
+### Hales Roberto Adrian
+
+De completat de autor.
+
+### Godja Lavinia
+
+De completat de autor.
+
+### Chiuzbăian David
+
+De completat de autor.
+
+### Cîmpean Roxana Nicoleta
+
+De completat de autor.
