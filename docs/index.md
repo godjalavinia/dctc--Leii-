@@ -39,7 +39,8 @@ Am revizuit modificările aduse notebook-ului comun și paginii proiectului Nume
 
 ### Chiuzbăian David
 
-De completat de autor.
+Am reformulat întrebarea studiului în README pentru a preciza că proiectul urmărește identificarea numerelor prime și analiza distribuției lor într-un interval de numere naturale.
+
 
 ### Cîmpean Roxana Nicoleta
 
