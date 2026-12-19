@@ -39,7 +39,7 @@ Am revizuit modificările aduse notebook-ului comun și paginii proiectului Nume
 
 ### Chiuzbăian David
 
-Am reformulat întrebarea studiului în README pentru a preciza că proiectul urmărește identificarea numerelor prime și analiza distribuției lor într-un interval de numere naturale.
+Am reformulat întrebarea studiului în README pentru a preciza că proiectul urmărește identificarea numerelor prime și analiza distribuției lor într-un interval de numere naturale.De asemenea, în calitate de responsabil de raport, am coordonat structurarea documentației și am integrat în repository rezultatele și modificările propuse de echipă prin pull request-uri.
 
 
 ### Cîmpean Roxana Nicoleta
