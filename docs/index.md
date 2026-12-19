@@ -31,7 +31,7 @@ Graficul arată că există 25 de numere prime până la 100, 46 până la 200 �
 
 ### Hales Roberto Adrian
 
-De completat de autor.
+Am lucrat la notebook-ul de explorare pentru proiectul Numere Prime. Am rulat analiza în Colab și am încărcat notebook-ul în depozitul echipei..
 
 ### Godja Lavinia
 
