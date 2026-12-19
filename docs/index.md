@@ -35,7 +35,7 @@ De completat de autor.
 
 ### Godja Lavinia
 
-De completat de autor.
+Am revizuit modificările aduse notebook-ului comun și paginii proiectului Numere Prime. Am aprobat și am îmbinat în ramura main pull request-urile pentru notebook și pentru pagina T6.
 
 ### Chiuzbăian David
 
